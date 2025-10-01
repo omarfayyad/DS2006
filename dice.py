@@ -1,13 +1,42 @@
 import random
 
+def rollD4():
+    """Roll a 4-sided dice."""
+    return random.randint(1, 4)
 
+def rollD6():
+    """Roll a standard 6-sided dice."""
+    return random.randint(1, 6)
 
-#User prompt to roll the dice
+def rollD8():
+    """Roll an 8-sided dice."""
+    return random.randint(1, 8)
 
-input("Press Enter to roll the dice...")
+def rollD12():
+    """Roll a 12-sided dice."""
+    return random.randint(1, 12)
 
-# Roll the dice
-result = random.randint(1, 20)
+def rollD20():
+    """Roll a 20-sided dice."""
+    return random.randint(1, 20)
 
-# Show the result
-print("You rolled a", result, "for a 20 sided dice instead of 6.")
+def rollD100():
+    """Roll a 100-sided dice."""
+    return random.randint(1, 100)
+
+# Example usage:
+if __name__ == "__main__":
+    input("Press Enter to roll a d4...")
+    print("You rolled a", rollD4())
+    
+    input("Press Enter to roll a d6...")
+    print("You rolled a", rollD6())
+    
+    input("Press Enter to roll a d8...")
+    print("You rolled a", rollD8())
+    
+    input("Press Enter to roll a d100...")
+    print("You rolled a", rollD100())
+    
+    input("Press Enter to roll a d12...")
+    print("You rolled a", rollD12())
